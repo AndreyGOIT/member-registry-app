@@ -42,3 +42,11 @@ Run application:
 ```bash
 dotnet run
 ```
+
+## MongoDB Backup
+
+The project includes a MongoDB database backup in the folder:
+
+mongodb-backup/
+
+The database can be restored using MongoDB Database Tools.
